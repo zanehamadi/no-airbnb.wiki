@@ -12,6 +12,8 @@
 
 ## Specific Solar System - '/solarsystem/id
 
+------
+
 # Back-End Routes
 
 ## GET /
