@@ -37,7 +37,7 @@
 ## POST /api/planets/id
 - Book a specific planet
 
-## PATCH /api/reviews/id
+## PUT /api/reviews/id
 - Edit a review
 
 ## POST /api/search
