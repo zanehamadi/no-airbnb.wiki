@@ -8,4 +8,4 @@
 
 ## Login Page - '/login'
 
-
+## Specific Solar System - '/solarsystem/id
